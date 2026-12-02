@@ -1,3 +1,10 @@
+## 1.3.4
+
+### Changed
+
+* README: Flutter in the headline, links to the docs site and the Persian guide, a Support section.
+* pub.dev topics: `flutter` replaces `khorshidi`.
+
 ## 1.3.3
 
 ### Changed
