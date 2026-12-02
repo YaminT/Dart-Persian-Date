@@ -4,7 +4,7 @@
 [![CI](https://github.com/YaminT/Dart-Persian-Date/actions/workflows/ci.yml/badge.svg)](https://github.com/YaminT/Dart-Persian-Date/actions/workflows/ci.yml)
 [![docs](https://img.shields.io/badge/docs-nodets.com%2Fjalali-0b7a75)](https://nodets.com/jalali/)
 
-Persian (Jalali, Shamsi) calendar for Dart.
+Persian (Jalali, Shamsi) calendar for Dart and Flutter.
 It converts between Gregorian and Jalali dates in both directions, knows leap years and month lengths, does date arithmetic, parses and formats dates with Persian month and weekday names and Persian digits, and has everything a date picker needs: Saturday-first weeks, month anchors, day ranges, and bounds.
 It reads dates written with a pattern or with month names, writes relative time (`3 روز پیش`), dates in Persian words, and parts of the day (`صبح`, `عصر`), counts whole months and years, and gives the moment of Nowruz (سال تحویل).
 The conversion is a port of [jalaali-js](https://github.com/jalaali/jalaali-js), so century years and leap cycles are handled correctly.
@@ -13,6 +13,8 @@ Iranian official holidays are in the companion package [iranian_holidays](https:
 It is pure Dart with no dependencies and works on the Web, Flutter, and the Dart VM.
 
 Also known as the Shamsi, Khorshidi, Solar Hijri, Hijri Shamsi, or Iranian calendar.
+Documentation: [nodets.com/jalali](https://nodets.com/jalali/), with a [Persian guide](https://nodets.com/articles/persian-date-dart-flutter/).
+
 Keywords: تقویم شمسی، تقویم جلالی، تقویم خورشیدی، هجری شمسی، هجری قمری، سال شاهنشاهی، تعطیلات رسمی ایران، تاریخ فارسی، تبدیل تاریخ میلادی به شمسی و شمسی به میلادی.
 
 ## معرفی به فارسی
@@ -585,6 +587,10 @@ The old 2820-year rule, still found in some code, is wrong as early as 1403 and 
 - The `ld` field, the `monthsLength` and `kabiseMonthsLength` tables, and the public `greToJal()` are gone.
   Use `isLeapYear` and `monthLength` instead.
 - Conversion results changed for some dates, because 0.1.x was wrong around Gregorian century years and Jalali leap cycles.
+
+## Support
+
+If jalali_date saved you time, a [like on pub.dev](https://pub.dev/packages/jalali_date) or a star on GitHub helps other Dart and Flutter developers find it.
 
 ## Credits
 
